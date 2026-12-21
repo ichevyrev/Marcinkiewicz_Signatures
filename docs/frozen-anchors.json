@@ -1,0 +1,79 @@
+{
+  "schema_version": 1,
+  "manifest_state": "AUTHOR_APPROVED",
+  "source": {
+    "path": "marcinkiewicz_finite.tex",
+    "sha256": "700f38daf528d748bc57eb6049d6f23331db0e45a301860b22c3a4660fe45293"
+  },
+  "approval": {
+    "date": "2026-12-10",
+    "decision": "Approve these declarations",
+    "scope": "The Lean declarations of shuffles, IsGrouplike and polynomial_signature_cumulant"
+  },
+  "abi_encoding": "UTF-8 reprStr of Lean ConstantInfo.type plus trailing newline, Lean 4.35.0",
+  "anchors": [
+    {
+      "id": "def:shuffles.v1",
+      "kind": "definition",
+      "path": "Marcinkiewicz/Shuffles.lean",
+      "export": "Marcinkiewicz.shuffles",
+      "contract": {
+        "id": "def:shuffles",
+        "version": "1"
+      },
+      "abi_sha256": "ec7f2ed8fa3a27498c655f6b875a2e8bd3da60cc3d3f169cb26859c4bdc3a589",
+      "full_file_sha256": "d97194b9cd970bb31c29da3d6b595e4eca63aa8465992244d559d58ac91374e0",
+      "definition_closure": [],
+      "state": "SEALED",
+      "source_labels": [
+        "eq:shuffle"
+      ]
+    },
+    {
+      "id": "def:grouplike.v1",
+      "kind": "definition",
+      "path": "Marcinkiewicz/Grouplike.lean",
+      "export": "Marcinkiewicz.IsGrouplike",
+      "contract": {
+        "id": "def:grouplike",
+        "version": "1"
+      },
+      "abi_sha256": "6fcbe7ad8341c5f520ded07452990c5800dda51555940e38da255f60b9023ee6",
+      "full_file_sha256": "66973d58bbf6bdbad3eeaad9f9d8cd6e82ad330cba6d2f256c7200a4ad89c3d0",
+      "definition_closure": [
+        "def:shuffles.v1"
+      ],
+      "state": "SEALED",
+      "source_labels": [
+        "sec:main",
+        "eq:shuffle"
+      ]
+    },
+    {
+      "id": "thm:main.v1",
+      "kind": "theorem",
+      "path": "Marcinkiewicz/Main.lean",
+      "export": "Marcinkiewicz.polynomial_signature_cumulant",
+      "contract": {
+        "id": "thm:main",
+        "version": "1"
+      },
+      "abi_sha256": "f305039de67bfb3a09bd3fd2b02e0d4dba48f46e3380ee53dd47ffed57da50a5",
+      "full_file_sha256": "19a3ce45880fc697e6cd5da8f06cd130b84b9f12bc178682fbd45d91b8c0687c",
+      "definition_closure": [
+        "def:shuffles.v1",
+        "def:grouplike.v1"
+      ],
+      "state": "SEALED",
+      "provider": "Marcinkiewicz.Proof.Main.polynomial_signature_cumulant",
+      "approved_draft_sha256": "0b51457b015cd2217ef4d4cee445e68c69591bea9064a227ee15b592dad77c06",
+      "proof_import": "import Marcinkiewicz.Proof.Main",
+      "sealed_body": "by\n  exact Marcinkiewicz.Proof.Main.polynomial_signature_cumulant b μ A X hX hg hi he",
+      "approved_draft_body": "by\n  sorry",
+      "source_labels": [
+        "thm:main",
+        "eq:squares"
+      ]
+    }
+  ]
+}
